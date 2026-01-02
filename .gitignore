@@ -8,3 +8,7 @@ build/
 
 # OS files
 .DS_Store
+
+# editor files
+.vscode/
+.idea/

@@ -1,6 +1,9 @@
+#include <shell.h>
 #include <stdio.h>
+#include <stdlib.h>
 
 int main() {
-    printf("Starting shell..\n");
-    return 0;
+    adish_loop();
+
+    return EXIT_SUCCESS;
 }
